@@ -1,0 +1,9 @@
+{
+  "substitutions": {
+    "paypal": ["paypa1","paypai","paypa11","pay-pal"],
+    "amazon": ["amaz0n","arnazon","amzon"],
+    "google": ["g00gle","gooogle","goog1e"],
+    "microsoft": ["micros0ft","rnicrosoft"],
+    "apple": ["app1e","appl3"]
+  }
+}

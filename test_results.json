@@ -1,0 +1,56 @@
+[
+  {
+    "name": "OCR Engine Import",
+    "status": "[PASS]",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "QR Engine Import",
+    "status": "[PASS]",
+    "passed": true,
+    "details": ""
+  },
+  {
+    "name": "Backend Connection",
+    "status": "[PASS]",
+    "passed": true,
+    "details": "Status: 200"
+  },
+  {
+    "name": "URL Analysis: http://paypal-security-verify.tk",
+    "status": "[PASS]",
+    "passed": true,
+    "details": "Verdict: PHISHING"
+  },
+  {
+    "name": "URL Analysis: https://www.paypal.com",
+    "status": "[PASS]",
+    "passed": true,
+    "details": "Verdict: SAFE"
+  },
+  {
+    "name": "Message Analysis",
+    "status": "[PASS]",
+    "passed": true,
+    "details": "Verdict: PHISHING"
+  },
+  {
+    "name": "Statistics Endpoint",
+    "status": "[PASS]",
+    "passed": true,
+    "details": "Total analyses: 1284"
+  },
+  {
+    "name": "Image Analysis (OCR)",
+    "status": "[PASS]",
+    "passed": true,
+    "details": "Verdict: SAFE"
+  },
+  {
+    "name": "QR Code Analysis",
+    "status": "[PASS]",
+    "passed": true,
+    "details": "Verdict: SAFE"
+  }
+]
